@@ -1,4 +1,0 @@
-﻿export interface Question { id:string; title:string; domain:string; intro:string; concept:string; strategy:string; execution:string; evaluation:string; conclusion:string; keywords:string[]; mnemonic:string; answer:string; rubric:string[]; recognition:{prompt:string;options:string[];answer:number}; order:string[]; recall:string }
-export interface RecordData { favorite:boolean; stage:number; hints:number; errors:number; mastered:boolean; due:string; interval:number; lastAward:string; answer:string; selfCheck:boolean; history:{date:string; correct:boolean; hints:number}[] }
-export interface AppData { version:1; questions:Question[]; records:Record<string,RecordData>; xp:number; activeId:string|null }
-export const blankRecord=():RecordData=>({favorite:false,stage:0,hints:0,errors:0,mastered:false,due:'',interval:0,lastAward:'',answer:'',selfCheck:false,history:[]});
